@@ -1,0 +1,4 @@
+﻿type_document,nb_documents,montant_total,montant_moyen,montant_max,montant_min,part_volume_pct,part_montant_pct
+CONTRAT,10,2573170.68,257317.07,406671.19,62535.4,33.3,35.6
+FACTURE,10,2164042.58,216404.26,474301.41,77494.5,33.3,29.9
+LETTRE_DE_CREDIT,10,2495316.72,249531.67,481923.54,5619.31,33.3,34.5

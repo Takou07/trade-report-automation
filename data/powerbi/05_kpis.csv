@@ -1,0 +1,2 @@
+﻿total_documents,montant_total_eur,montant_moyen_eur,montant_max_eur,nb_alertes_critique,nb_alertes_attention,nb_alertes_normal,score_qualite_moyen,taux_extraction_pct,nb_entreprises_uniques,periode_debut,periode_fin,date_generation
+30,7232529.98,241084.33,481923.54,6,11,13,100.0,100.0,9,2024-01-11,2024-12-26,2026-05-12 10:16:21
